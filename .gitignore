@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.mp3
+*.wav
+*.log
+# Piper voice model is large; download it separately (see README).
+voices/*.onnx
+voices/*.onnx.json
